@@ -107,7 +107,7 @@
     "@nanostores/preact": "^0.5.1",
     "canvas-confetti": "^1.9.3",
     "jsdoc-api": "^8.0.0",
-    "minimatch": "^9.0.5",
+    "minimatch": "^11.0.0",
     "nanostores": "^0.10.3",
     "rehype-autolink-headings": "^7.1.0",
     "rehype-slug": "^6.0.0",
